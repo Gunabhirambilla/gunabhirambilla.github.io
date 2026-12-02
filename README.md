@@ -34,3 +34,11 @@ python3 -m http.server 8000
 
 Static-host friendly. Works on GitHub Pages, Netlify, Vercel, Cloudflare Pages, S3 + CloudFront, etc.
 No environment variables, no secrets, no build command.
+
+## Status: frozen (Dec 2026)
+
+Design and structure are frozen. Only these changes go in until the Tier 2 job search is done:
+- a new case study, once it has public code to link
+- corrections to facts or broken things
+
+No new sections, visual redesigns or tooling.

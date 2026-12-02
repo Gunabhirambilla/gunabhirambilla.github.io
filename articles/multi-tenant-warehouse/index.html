@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Designing a Multi-Tenant Healthcare Data Warehouse in Snowflake — Gunabhiram Billa</title>
-<meta name="description" content="How to architect a Snowflake warehouse that safely serves multiple healthcare tenants — isolation, conformed dimensions, governance, and the patterns that scale to 60+ dashboards." />
+<meta name="description" content="How to architect a Snowflake warehouse that safely serves multiple healthcare tenants — isolation, conformed dimensions, governance, and the patterns that scale to 250 customers." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@
   <div class="inner">
     <div class="brand">
       <span class="brand-dot"></span>
-      <span>GB / Data Engineer</span>
+      <span>GB / Data &amp; Analytics Engineer</span>
     </div>
     <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <div class="nav-links">
@@ -57,7 +57,7 @@
       <span>14 min read</span>
     </div>
     <h1 class="article-title reveal d1">Designing a Multi-Tenant Healthcare Data Warehouse in <span class="italic">Snowflake.</span></h1>
-    <p class="article-deck reveal d2">Multiple customers. Shared infrastructure. Strict isolation. Here's the architecture I built to serve 60+ multi-tenant dashboards without sacrificing governance, performance, or sanity.</p>
+    <p class="article-deck reveal d2">Multiple customers. Shared infrastructure. Strict isolation. Here's the architecture I built to serve 250 customers from one set of dashboards without sacrificing governance, performance, or sanity.</p>
 
     <div class="hero-image reveal d3">
       <svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
@@ -287,7 +287,7 @@
         </div>
 
         <h2 id="takeaways"><span class="num">06 — Takeaways</span>What this bought us</h2>
-        <p>This architecture became the foundation for <strong>60+ multi-tenant customer dashboards</strong> and dozens of internal analytical use cases. Onboarding a new customer is now a config change, not a code change. Cross-tenant benchmarking — once a manual spreadsheet exercise — runs as a single query. Drift between consumers stopped, because there is one place where business logic lives.</p>
+        <p>This architecture became the foundation for <strong>customer dashboards serving 250 tenants</strong>, each filtered to its own data and layout and dozens of internal analytical use cases. Onboarding a new customer is now a config change, not a code change. Cross-tenant benchmarking — once a manual spreadsheet exercise — runs as a single query. Drift between consumers stopped, because there is one place where business logic lives.</p>
 
         <p>If I had to compress what I learned into a few lines:</p>
 
